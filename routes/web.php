@@ -22,20 +22,23 @@ $site = function () {
     Route::get('insights/{slug}', [InsightController::class, 'show']);
     Route::get('media/{slug}', [MediaController::class, 'show']);
 
-    // Eski uzun xizmat sluglari → yangi qisqa URL lar (301, til prefiksini saqlaydi).
-    $legacy = [
-        'financial-modeling-investment-analysis' => 'financial-modeling',
-        'independent-financial-review' => 'independent-review',
-        'business-diagnostics-analysis' => 'business-diagnostics',
-        'data-analytics-visualization' => 'data-analytics',
-        'website-development-maintenance' => 'website-development',
-    ];
-    foreach ($legacy as $old => $new) {
-        Route::get('advisory/'.$old, fn () => redirect(str_replace($old, $new, request()->path()).'/', 301));
-    }
-
     Route::get('advisory/{service}', [ServiceController::class, 'show']);
 };
+
+// Eski uzun xizmat sluglari → yangi qisqa URL lar (301, har til uchun alohida).
+// Route::redirect ishlatilgan — closure emas, route:cache bilan mos.
+$legacy = [
+    'financial-modeling-investment-analysis' => 'financial-modeling',
+    'independent-financial-review' => 'independent-review',
+    'business-diagnostics-analysis' => 'business-diagnostics',
+    'data-analytics-visualization' => 'data-analytics',
+    'website-development-maintenance' => 'website-development',
+];
+foreach (['' => '', 'ru' => 'ru/', 'uz' => 'uz/'] as $prefix) {
+    foreach ($legacy as $old => $new) {
+        Route::redirect($prefix.'advisory/'.$old, '/'.$prefix.'advisory/'.$new, 301);
+    }
+}
 
 $site();
 Route::prefix('ru')->name('ru.')->group($site);
