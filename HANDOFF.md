@@ -67,3 +67,4 @@
 - Launch yakuni: APP_DEBUG=false ✅, Telescope yopiq ✅, prune+cron ✅ (hosting segfault → minimal ext to'plam), admin parol (mijoz), redirectlar KERAK EMAS (sayt 3 kunlik, indeks yo'q).
 - Kontakt: mijoz emailiga test YUBORILDI ✅ (`sherovatov92@gmail.com`, ok:true).
 - RU+UZ kontent: admin orqali tarjimalar qo'shilmoqda (bir xil slug + Til prefiksi).
+- 2026-12-15: FINAL doc (`FinanceLab_Website_Localization_FINAL_EN_RU_UZ.docx`, git da YO'Q — `.gitignore` da) → 4 lang fayl (~460 yozuv) + DB da 6 loyiha RU/UZ qatori. EN tegilmadi. Maqola sarlavha/tanasi — keyingi bosqich. Scope RU/UZ da EN ligicha.
