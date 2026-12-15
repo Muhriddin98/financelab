@@ -328,6 +328,11 @@ return [
             'icon' => 'fas fa-fw fa-table',
         ],
         [
+            'text' => 'Jamoa',
+            'url' => 'admin/team',
+            'icon' => 'fas fa-fw fa-users',
+        ],
+        [
             'text' => 'Murojaatlar',
             'url' => 'admin/messages',
             'icon' => 'fas fa-fw fa-envelope',

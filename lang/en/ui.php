@@ -71,6 +71,7 @@ return [
     'terms_p3' => 'FinanceLab branding and supplied materials remain subject to their owners’ rights. Photographic assets are used subject to the applicable third-party terms.',
 
     'founder_eyebrow' => 'Founder',
+    'about_founder_eyebrow' => 'Founder & Lead Advisor',
     'founder_alt' => 'Founder portrait placeholder from the supplied design reference',
     'impact_value' => 'Real impact',
     'impact_label' => 'Through analysis & knowledge',

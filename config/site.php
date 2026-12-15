@@ -39,24 +39,46 @@ return [
     'about_page' => [
         'who' => [
             'label' => 'Who we are',
-            'title' => 'Built on experience. Driven by analysis.',
-            'paragraphs' => [
-                'FinanceLab is an Uzbekistan-based financial and investment advisory brand founded by Laziz Sherovatov.',
-                'Built on extensive experience in financial modeling, investment analysis, feasibility studies and independent financial-economic reviews, FinanceLab focuses on turning complex financial and economic information into clear, decision-ready insights.',
-                'With practical experience across mining, metallurgy, automotive and manufacturing projects, we combine analytical rigor with real-industry understanding to support investment and business decisions.',
+            'title' => 'FinanceLab at a Glance',
+            'text' => 'FinanceLab brings together financial expertise, industry knowledge and data-driven analytical capabilities. We help clients evaluate investment opportunities, assess financial performance and develop practical solutions for complex business and investment challenges.',
+        ],
+        'expertise' => [
+            'label' => 'Our expertise',
+            'title' => 'Integrated expertise for complex business decisions.',
+            'text' => 'Effective investment and business advisory requires more than financial calculations. It demands an understanding of industry dynamics, operational realities and the economic drivers behind financial performance. Our work combines three complementary areas:',
+            'cards' => [
+                ['icon' => 'chart-no-axes-column', 'title' => 'Financial & Investment Advisory', 'text' => 'Financial modeling, feasibility studies, investment analysis and business diagnostics.'],
+                ['icon' => 'factory', 'title' => 'Industry Expertise', 'text' => 'Specialized knowledge across automotive, mining and metallurgy, and manufacturing.'],
+                ['icon' => 'layers', 'title' => 'Data Intelligence & Digital Solutions', 'text' => 'Data analysis, visualization and digital tools that turn complex information into useful business insights.'],
             ],
         ],
-        'approach' => [
-            'label' => 'Our approach',
-            'title' => 'From complexity to clarity.',
-            'paragraphs' => [
-                'Good financial decisions require more than calculations. They depend on sound assumptions, a clear understanding of business and industry economics, and the ability to recognize risks, uncertainties and alternative outcomes.',
-                'Our approach combines rigorous financial analysis with practical project experience. We examine how technical, commercial and financial assumptions interact, evaluate their implications and translate the results into meaningful conclusions.',
+        'founder' => [
+            'highlights' => [
+                ['icon' => 'briefcase', 'title' => '8+ years', 'text' => 'of professional experience'],
+                ['icon' => 'layers', 'title' => '50+ projects', 'text' => 'reviewed across capital-intensive sectors'],
+                ['icon' => 'factory', 'title' => 'Key industries', 'text' => 'Mining & Metallurgy, Automotive, Manufacturing and other industrial sectors.'],
             ],
-            'cards' => [
-                ['icon' => 'chart-no-axes-column', 'title' => 'Analytical Rigor', 'text' => 'Transparent assumptions, consistent methods and evidence-based conclusions.'],
-                ['icon' => 'factory', 'title' => 'Industry Understanding', 'text' => 'Financial analysis grounded in real business and project economics.'],
-                ['icon' => 'target', 'title' => 'Decision Focus', 'text' => 'Practical insights that support informed investment and management decisions.'],
+        ],
+        'team' => [
+            'label' => 'Our team & associated advisors',
+            'title' => 'Experienced professionals. Complementary expertise.',
+            'text' => 'FinanceLab brings together financial advisory expertise and a network of independent senior professionals with specialized industry and technical knowledge. This flexible collaboration model allows us to assemble multidisciplinary teams tailored to the specific needs of each assignment.',
+            'note' => 'Associated advisors collaborate with FinanceLab on a project-specific basis and maintain their independent professional status.',
+        ],
+        'emerging' => [
+            'label' => 'Emerging talent',
+            'title' => 'Developing the next generation of analytical professionals.',
+            'text' => 'We believe that strong analytical capabilities are developed through a combination of academic knowledge, practical experience and professional guidance. FinanceLab aims to provide emerging talent with opportunities to contribute to real-world research, financial analysis and advisory assignments under experienced professional supervision.',
+        ],
+        'how' => [
+            'label' => 'How we work',
+            'title' => 'The right expertise for every engagement.',
+            'text' => 'Every assignment presents a different combination of financial, industry and analytical challenges. Rather than relying on a fixed team structure, FinanceLab follows a flexible, engagement-specific approach.',
+            'steps' => [
+                ['num' => '01', 'icon' => 'search', 'title' => 'Understand the challenge', 'text' => 'We identify the client’s objectives, decision context and key analytical requirements.'],
+                ['num' => '02', 'icon' => 'users', 'title' => 'Bring together relevant expertise', 'text' => 'We determine the financial, industry and technical capabilities needed for the assignment.'],
+                ['num' => '03', 'icon' => 'chart-no-axes-column', 'title' => 'Analyze with rigor', 'text' => 'We apply structured methodologies, transparent assumptions and evidence-based analysis.'],
+                ['num' => '04', 'icon' => 'flag', 'title' => 'Deliver actionable insights', 'text' => 'We focus on findings and recommendations that support practical business and investment decisions.'],
             ],
         ],
     ],

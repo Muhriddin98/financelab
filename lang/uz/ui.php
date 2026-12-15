@@ -71,6 +71,8 @@ return [
     'terms_p3' => 'FinanceLab brendi va taqdim etilgan materiallar egalari huquqida qoladi. Fotomateriallar uchinchi tomon shartlariga muvofiq ishlatiladi.',
 
     'founder_eyebrow' => 'ASOSCHI',
+
+    'about_founder_eyebrow' => 'Asoschi va yetakchi maslahatchi',
     'founder_alt' => 'Asoschi portreti (taqdim etilgan dizayn-maketdan vaqtincha rasm)',
     'impact_value' => 'Real taʼsir',
     'impact_label' => 'Tahlil va bilim orqali',

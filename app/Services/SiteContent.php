@@ -5,6 +5,7 @@ namespace App\Services;
 use App\Models\Article;
 use App\Models\PortfolioItem;
 use App\Models\Project;
+use App\Models\TeamMember;
 
 /**
  * Site content repository.
@@ -73,6 +74,9 @@ class SiteContent
             'serviceDescriptions' => $d['service_descriptions'],
             'serviceGroups' => $d['service_groups'],
             'aboutPage' => $d['about_page'] ?? [],
+            'aboutFounder' => $this->teamFounder(),
+            'teamAdvisors' => $this->teamAdvisors(),
+            'teamEmerging' => $this->teamEmerging(),
             'legal' => $d['legal'] ?? [],
             'serviceSlugs' => $this->data['service_slugs'],
             'industries' => $d['industries'],
@@ -165,6 +169,35 @@ class SiteContent
         }
 
         return $out;
+    }
+
+    /** Founder bloki (About): joriy til, bo'lmasa EN qatori. */
+    public function teamFounder(): ?TeamMember
+    {
+        return $this->teamByType('founder')->first();
+    }
+
+    /** "Experienced professionals" kartalari: joriy til, bo'lmasa EN qatorlari. */
+    public function teamAdvisors()
+    {
+        return $this->teamByType('advisor');
+    }
+
+    /** "Emerging talent" kartalari: joriy til, bo'lmasa EN qatorlari. */
+    public function teamEmerging()
+    {
+        return $this->teamByType('emerging');
+    }
+
+    protected function teamByType(string $type)
+    {
+        $locale = app()->getLocale();
+        $query = fn ($loc) => TeamMember::where('type', $type)->where('is_published', true)
+            ->where('locale', $loc)->orderBy('sort_order')->orderBy('id')->get();
+
+        $rows = $query($locale);
+
+        return $rows->isNotEmpty() ? $rows : $query('en');
     }
 
     public function projects()

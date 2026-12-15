@@ -61,44 +61,91 @@
         @endif
 
         @if($section === 'about')
-            <section class="detail-section about-who">
-                <div class="container detail-grid">
-                    <div class="detail-copy">
-                        <p class="eyebrow">{{ $aboutPage['who']['label'] }}</p>
+            <section class="ab-sec ab-who">
+                <div class="container ab-who-grid">
+                    <div>
+                        <p class="ab-eyebrow">{{ $aboutPage['who']['label'] }}</p>
                         <h2>{{ $aboutPage['who']['title'] }}</h2>
-                        @foreach($aboutPage['who']['paragraphs'] as $t)<p>{{ $t }}</p>@endforeach
                     </div>
-                    <div class="detail-image about-photo">
-                        @if(is_file(public_path('images/about.webp')))
-                        <img src="/images/about.webp?v={{ @filemtime(public_path('images/about.webp')) ?: 1 }}" alt="FinanceLab" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent">
-                        @else
-                        <img src="/images/media.webp" alt="FinanceLab" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent">
-                        @endif
-                    </div>
+                    <p class="ab-who-text">{{ $aboutPage['who']['text'] }}</p>
                 </div>
             </section>
 
-            <section class="detail-section about-approach">
-                <div class="container detail-grid">
-                    <div class="detail-copy">
-                        <p class="eyebrow">{{ $aboutPage['approach']['label'] }}</p>
-                        <h2>{{ $aboutPage['approach']['title'] }}</h2>
-                        @foreach($aboutPage['approach']['paragraphs'] as $t)<p>{{ $t }}</p>@endforeach
+            <section class="ab-sec ab-exp">
+                <div class="container">
+                    <div class="ab-split">
+                        <div>
+                            <p class="ab-eyebrow">{{ $aboutPage['expertise']['label'] }}</p>
+                            <h2>{{ $aboutPage['expertise']['title'] }}</h2>
+                        </div>
+                        <p>{{ $aboutPage['expertise']['text'] }}</p>
                     </div>
-                    <div class="approach-cards">
-                        @foreach($aboutPage['approach']['cards'] as $card)
-                        <article class="approach-card">
-                            <span class="approach-icon">@include('partials.lucide', ['name' => $card['icon'], 'size' => 30])</span>
-                            <h3>{{ $card['title'] }}</h3>
-                            <p>{{ $card['text'] }}</p>
+                    <div class="ab-exp-cards">
+                        @foreach($aboutPage['expertise']['cards'] as $card)
+                        <article class="ab-exp-card">
+                            <span class="ab-icon-box">@include('partials.lucide', ['name' => $card['icon'], 'size' => 28])</span>
+                            <div>
+                                <h3>{{ $card['title'] }}</h3>
+                                <p>{{ $card['text'] }}</p>
+                            </div>
                         </article>
                         @endforeach
                     </div>
                 </div>
             </section>
 
-            @include('partials.pillars', ['label' => __('ui.three_directions'), 'description' => __('ui.three_directions_desc')])
-            @include('partials.founder')
+            @include('partials.about-founder')
+
+            <section class="ab-sec ab-team">
+                <div class="container">
+                    <p class="ab-eyebrow">{{ $aboutPage['team']['label'] }}</p>
+                    <h2>{{ $aboutPage['team']['title'] }}</h2>
+                    <p class="ab-team-intro">{{ $aboutPage['team']['text'] }}</p>
+                    <div class="ab-adv-grid">
+                        @foreach($teamAdvisors as $m)
+                        @include('partials.team-card', ['m' => $m])
+                        @endforeach
+                    </div>
+                    <p class="ab-team-note">@include('partials.lucide', ['name' => 'info', 'size' => 18])<span>{{ $aboutPage['team']['note'] }}</span></p>
+                </div>
+            </section>
+
+            <section class="ab-sec ab-emerging">
+                <div class="container">
+                    <p class="ab-eyebrow">{{ $aboutPage['emerging']['label'] }}</p>
+                    <h2>{{ $aboutPage['emerging']['title'] }}</h2>
+                    <p class="ab-emerging-text">{{ $aboutPage['emerging']['text'] }}</p>
+                    <div class="ab-adv-grid">
+                        @foreach($teamEmerging as $m)
+                        @include('partials.team-card', ['m' => $m])
+                        @endforeach
+                    </div>
+                </div>
+            </section>
+
+            <section class="ab-sec ab-how">
+                <div class="container">
+                    <div class="ab-split">
+                        <div>
+                            <p class="ab-eyebrow">{{ $aboutPage['how']['label'] }}</p>
+                            <h2>{{ $aboutPage['how']['title'] }}</h2>
+                        </div>
+                        <p>{{ $aboutPage['how']['text'] }}</p>
+                    </div>
+                    <div class="ab-steps">
+                        @foreach($aboutPage['how']['steps'] as $st)
+                        <article class="ab-step">
+                            <span class="ab-step-num">{{ $st['num'] }}</span>
+                            <div class="ab-step-top">
+                                <span class="ab-step-icon">@include('partials.lucide', ['name' => $st['icon'], 'size' => 24])</span>
+                                <h3>{{ $st['title'] }}</h3>
+                            </div>
+                            <p>{{ $st['text'] }}</p>
+                        </article>
+                        @endforeach
+                    </div>
+                </div>
+            </section>
         @endif
 
         @if($section === 'projects')

@@ -8,6 +8,7 @@ use App\Http\Controllers\Admin\PortfolioController;
 use App\Http\Controllers\Admin\ProfileController;
 use App\Http\Controllers\Admin\ProjectController;
 use App\Http\Controllers\Admin\StaticImageController;
+use App\Http\Controllers\Admin\TeamController;
 use Illuminate\Support\Facades\Route;
 
 Route::prefix('admin')->name('admin.')->group(function () {
@@ -25,6 +26,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::resource('projects', ProjectController::class)->except('show');
         Route::resource('articles', ArticleController::class)->except('show');
         Route::resource('portfolio', PortfolioController::class)->except('show');
+        Route::resource('team', TeamController::class)->except('show');
         Route::post('upload-image', [ArticleController::class, 'uploadImage'])->name('upload-image');
         Route::get('profile', [ProfileController::class, 'edit'])->name('profile.edit');
         Route::put('profile', [ProfileController::class, 'update'])->name('profile.update');

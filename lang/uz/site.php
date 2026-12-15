@@ -41,24 +41,46 @@ return [
     'about_page' => [
         'who' => [
             'label' => 'Biz kimmiz',
-            'title' => 'Loyiha tajribasi va puxta tahlil.',
-            'paragraphs' => [
-                'FinanceLab O‘zbekistonda Laziz Sherovatov asos solgan moliyaviy va investitsiya konsaltingi brendidir.',
-                'Moliyaviy model tuzish, investitsiyalarni tahlil qilish, TIA tayyorlash va mustaqil ekspertiza tajribasiga tayangan holda murakkab moliyaviy-iqtisodiy ma’lumotlardan qaror uchun tushunarli xulosalar chiqaramiz.',
-                'Investitsiya va biznes qarorlarini tahlil qilishda tarmoq xususiyatlarini hamda konchilik, metallurgiya, avtomobilsozlik va sanoat ishlab chiqarishidagi amaliy tajribani hisobga olamiz.',
+            'title' => 'FinanceLab bir nazarda',
+            'text' => 'FinanceLab moliyaviy ekspertiza, sohaviy bilim va ma’lumotlarga asoslangan tahliliy salohiyatni birlashtiradi. Biz mijozlarga investitsiya imkoniyatlarini baholash, moliyaviy natijalarni tahlil qilish va murakkab biznes hamda investitsiya vazifalari uchun amaliy yechimlar ishlab chiqishda yordam beramiz.',
+        ],
+        'expertise' => [
+            'label' => 'Bizning ekspertizamiz',
+            'title' => 'Murakkab biznes qarorlari uchun integratsiyalashgan ekspertiza.',
+            'text' => 'Samarali investitsiya va biznes konsaltingi moliyaviy hisob-kitoblardan ko‘proq narsani talab qiladi. U soha dinamikasi, operatsion voqelik va moliyaviy natijalar ortidagi iqtisodiy omillarni tushunishni nazarda tutadi. Ishimiz uchta bir-birini to‘ldiruvchi yo‘nalishni birlashtiradi:',
+            'cards' => [
+                ['title' => 'Moliyaviy va investitsiya konsaltingi', 'text' => 'Moliyaviy modellashtirish, TIA, investitsiya tahlili va biznes diagnostikasi.'],
+                ['title' => 'Sohaviy ekspertiza', 'text' => 'Avtomobilsozlik, konchilik va metallurgiya hamda sanoat ishlab chiqarishi bo‘yicha maxsus bilimlar.'],
+                ['title' => 'Ma’lumotlar intellekti va raqamli yechimlar', 'text' => 'Ma’lumotlar tahlili, vizualizatsiya va murakkab axborotni foydali biznes xulosalariga aylantiruvchi raqamli vositalar.'],
             ],
         ],
-        'approach' => [
-            'label' => 'Bizning yondashuv',
-            'title' => 'Loyihalarni qanday tahlil qilamiz?',
-            'paragraphs' => [
-                'Asosli moliyaviy qaror uchun hisob-kitobning o‘zi yetmaydi. Taxminlarni tekshirish, biznes va tarmoq iqtisodiyotini tushunish, xatarlar, noaniqlik hamda muqobil ssenariylarni hisobga olish zarur.',
-                'Moliyaviy tahlilni loyiha tajribasi bilan birlashtiramiz. Texnik, tijorat va moliyaviy taxminlar bir-biriga qanday bog‘langanini tekshirib, ularning loyiha natijasiga ta’sirini tushuntiramiz.',
+        'founder' => [
+            'highlights' => [
+                ['title' => '8+ yil', 'text' => 'professional tajriba'],
+                ['title' => '50+ loyiha', 'text' => 'kapital talab tarmoqlarda ko‘rib chiqilgan'],
+                ['title' => 'Asosiy tarmoqlar', 'text' => 'Konchilik va metallurgiya, avtomobilsozlik, ishlab chiqarish va boshqa sanoat tarmoqlari.'],
             ],
-            'cards' => [
-                ['title' => 'Puxta tahlil', 'text' => 'Shaffof farazlar, izchil usullar va dalillarga asoslangan xulosalar.'],
-                ['title' => 'Tarmoqni tushunish', 'text' => 'Real biznes va loyiha iqtisodiyotiga asoslangan moliyaviy tahlil.'],
-                ['title' => 'Qaror uchun amaliy xulosalar', 'text' => 'Asosli investitsion va boshqaruv qarorlarini qoʻllab-quvvatlovchi amaliy xulosalar.'],
+        ],
+        'team' => [
+            'label' => 'Bizning jamoa va assotsiatsiyalangan maslahatchilar',
+            'title' => 'Tajribali mutaxassislar. Bir-birini to‘ldiruvchi ekspertiza.',
+            'text' => 'FinanceLab moliyaviy konsalting ekspertizasi va maxsus soha hamda texnik bilimlarga ega mustaqil katta mutaxassislar tarmog‘ini birlashtiradi. Bunday moslashuvchan hamkorlik modeli har bir topshiriqning aniq ehtiyojlariga mos ko‘p tarmoqli jamoalarni shakllantirish imkonini beradi.',
+            'note' => 'Assotsiatsiyalangan maslahatchilar FinanceLab bilan loyiha asosida hamkorlik qiladi va o‘zlarining mustaqil professional maqomini saqlab qoladi.',
+        ],
+        'emerging' => [
+            'label' => 'Yosh iste’dodlar',
+            'title' => 'Tahlilchi mutaxassislarning yangi avlodini tarbiyalaymiz.',
+            'text' => 'Biz kuchli tahliliy ko‘nikmalar akademik bilim, amaliy tajriba va professional rahbarlik uyg‘unligida shakllanadi deb hisoblaymiz. FinanceLab yosh mutaxassislarga tajribali professionallar nazoratida real tadqiqotlar, moliyaviy tahlil va konsalting topshiriqlarida ishtirok etish imkoniyatlarini taqdim etishga intiladi.',
+        ],
+        'how' => [
+            'label' => 'Qanday ishlaymiz',
+            'title' => 'Har bir loyiha uchun to‘g‘ri ekspertiza.',
+            'text' => 'Har bir topshiriq moliyaviy, sohaviy va tahliliy muammolarning turli uyg‘unligini taqdim etadi. FinanceLab qat’iy jamoa tuzilmasiga tayanmasdan, aniq loyihaga moslashgan moslashuvchan yondashuvni qo‘llaydi.',
+            'steps' => [
+                ['title' => 'Vazifani tushunish', 'text' => 'Mijozning maqsadlari, qaror konteksti va asosiy tahliliy talablarini aniqlaymiz.'],
+                ['title' => 'Kerakli ekspertizani jalb qilish', 'text' => 'Topshiriq uchun zarur moliyaviy, sohaviy va texnik salohiyatni belgilaymiz.'],
+                ['title' => 'Puxta tahlil qilish', 'text' => 'Tizimli metodologiyalar, shaffof farazlar va dalillarga asoslangan tahlilni qo‘llaymiz.'],
+                ['title' => 'Amaliy xulosalarni yetkazish', 'text' => 'Amaliy biznes va investitsiya qarorlarini qo‘llab-quvvatlovchi xulosalar va tavsiyalarga e’tibor qaratamiz.'],
             ],
         ],
     ],
