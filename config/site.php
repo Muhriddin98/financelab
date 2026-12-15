@@ -445,7 +445,7 @@ return [
         'pillars' => ['label' => 'One brand. Three directions.', 'title' => 'Solve. Teach. Explain.', 'description' => 'FinanceLab combines analytical thinking, real-world experience and modern tools to create solutions, knowledge and opportunities.'],
         'expertise' => ['label' => 'Our expertise', 'title' => "From complex data\nto clear decisions.", 'description' => 'We provide analytical and financial solutions across the full investment cycle — from idea and concept to bankable feasibility and implementation support.'],
         'industries' => ['label' => 'Industries', 'title' => "Experience across\ncapital-intensive industries.", 'description' => 'We work on projects in key sectors of the economy, combining industry understanding with strong financial and analytical expertise.'],
-        'work' => ['label' => 'Selected work', 'title' => 'Real projects. Tangible impact.'],
+        'work' => ['label' => 'Selected work', 'title' => 'Experience behind the expertise.'],
         'insights' => ['label' => 'Latest articles & insights', 'title' => 'Analysis. Ideas. Perspectives.'],
         'cta' => ['label' => 'Let’s build better decisions', 'title' => "Have a project to evaluate\nor a topic to explore?"],
         'actions' => [
@@ -491,7 +491,7 @@ return [
             'image' => '/images/advisory.webp',
         ],
         'projects' => [
-            'label' => 'Selected work', 'title' => 'Real projects. Tangible impact.',
+            'label' => 'Selected work', 'title' => 'Experience behind the expertise.',
             'intro' => 'Explore representative project scopes across capital-intensive sectors. Client identities can remain confidential.',
         ],
         'insights' => [

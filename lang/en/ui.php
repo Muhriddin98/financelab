@@ -85,6 +85,13 @@ return [
     'th_scope' => 'Scope of work',
     'projects_badge' => 'projects',
 
+    'portfolio_note_title' => 'About This Portfolio',
+    'portfolio_note_body' => [
+        'The projects presented below reflect the professional experience of FinanceLab’s founder, Laziz Sherovatov, gained through previous employment and independent professional engagements.',
+        'They demonstrate the practical expertise and industry understanding behind FinanceLab’s advisory capabilities.',
+        'Unless explicitly identified as a FinanceLab engagement, these projects should not be interpreted as work commissioned from or delivered by FinanceLab.',
+    ],
+
     'c_email' => 'Email',
     'c_phone' => 'Phone',
     'c_location' => 'Location',

@@ -44,6 +44,7 @@ $icons = [
     'briefcase' => '<rect width="20" height="14" x="2" y="6" rx="2"></rect><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>',
     'check' => '<path d="M20 6 9 17l-5-5"></path>',
     'check-circle' => '<circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path>',
+    'info' => '<circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path>',
     'users' => '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path>',
     'gauge' => '<path d="m12 14 4-4"></path><path d="M3.34 19a10 10 0 1 1 17.32 0"></path>',
     'alert-triangle' => '<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path>',
@@ -64,6 +65,6 @@ $icons = [
 ];
 $inner = $icons[$name] ?? '';
 if ($name === 'mouse') { $stroke = 1.2; }
-if (in_array($name, ['chart-no-axes-combined','file-text','coins','presentation','scan-line','chart-pie','monitor','database','mountain','car','factory','zap','landmark','upload','mail','phone','map-pin','shield-check','shield','lock','user','share-2','cookie','sliders-horizontal','refresh-cw','scale','briefcase','check','check-circle','users','gauge','alert-triangle','code','search','clipboard-list','file-chart-column','file-spreadsheet','monitor-chart','code-xml','calendar','trending-up','target','layers','calendar-days','network','chart-column','chart-line','goal','chart-no-axes-column'])) { $stroke = 1.25; }
+if (in_array($name, ['chart-no-axes-combined','file-text','coins','presentation','scan-line','chart-pie','monitor','database','mountain','car','factory','zap','landmark','upload','mail','phone','map-pin','shield-check','shield','lock','user','share-2','cookie','sliders-horizontal','refresh-cw','scale','briefcase','check','info','check-circle','users','gauge','alert-triangle','code','search','clipboard-list','file-chart-column','file-spreadsheet','monitor-chart','code-xml','calendar','trending-up','target','layers','calendar-days','network','chart-column','chart-line','goal','chart-no-axes-column'])) { $stroke = 1.25; }
 @endphp
 <svg xmlns="http://www.w3.org/2000/svg" width="{{ $size }}" height="{{ $size }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="{{ $stroke }}" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-{{ $name }}" aria-hidden="true">{!! $inner !!}</svg>

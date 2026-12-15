@@ -85,6 +85,13 @@ return [
     'th_scope' => 'Ishlar tarkibi',
     'projects_badge' => 'loyiha',
 
+    'portfolio_note_title' => 'Loyihalar portfeli haqida',
+    'portfolio_note_body' => [
+        'Quyida keltirilgan loyihalar FinanceLab asoschisi Laziz Sherovatovning avvalgi mehnat faoliyati va mustaqil professional loyihalar doirasida orttirgan tajribasini aks ettiradi.',
+        'Ushbu tajriba FinanceLab’ning konsalting faoliyatiga asos bo‘luvchi amaliy kompetensiyalar va iqtisodiyot tarmoqlarining o‘ziga xos xususiyatlarini chuqur tushunish salohiyatini namoyish etadi.',
+        'Agar loyiha alohida ravishda FinanceLab tomonidan bajarilgan deb ko‘rsatilmagan bo‘lsa, u FinanceLab brendi ostida buyurtma qilingan yoki amalga oshirilgan loyiha sifatida talqin qilinmasligi kerak.',
+    ],
+
     'c_email' => 'El. pochta',
     'c_phone' => 'Telefon',
     'c_location' => 'Manzil',

@@ -139,7 +139,7 @@ return [
         'pillars' => ['label' => 'BITTA BREND. UCH YO‘NALISH.', 'title' => 'Yechim topamiz. O‘rgatamiz. Tushuntiramiz.', 'description' => 'FinanceLab amaliy yechimlar yaratish, bilimlarni rivojlantirish va yangi imkoniyatlar ochish uchun tahliliy fikrlash, real tajriba hamda zamonaviy vositalarni birlashtiradi.'],
         'expertise' => ['label' => 'BIZNING EKSPERTIZAMIZ', 'title' => "Murakkab ma’lumotlardan asosli qarorlargacha.", 'description' => 'Loyihaning barcha bosqichlarida moliyaviy va tahliliy ko‘mak beramiz: — g‘oya va konsepsiyadan loyihani moliyaviy-iqtisodiy asoslash hamda amalga oshirishdagi tahliliy ko‘makkacha.'],
         'industries' => ['label' => 'TARMOQLAR', 'title' => "Yirik tarmoqlardagi tajriba.", 'description' => 'Iqtisodiyotning asosiy tarmoqlaridagi loyihalar bilan ishlaymiz. Hisob-kitob va xulosalarda har bir tarmoqning o‘ziga xos jihatlarini hisobga olamiz.'],
-        'work' => ['label' => 'TANLANGAN LOYIHALAR', 'title' => 'Real loyihalar. Amaliy natijalar.'],
+        'work' => ['label' => 'TANLANGAN LOYIHALAR', 'title' => 'Amaliy tajribaga asoslangan professional salohiyat.'],
         'insights' => ['label' => 'SO‘NGGI MAQOLALAR VA TADQIQOTLAR', 'title' => 'Tahlil. G‘oyalar. Istiqbollar.'],
         'cta' => ['label' => 'ASOSLANGAN QARORLAR SARI BIRGALIKDA', 'title' => "Loyihani baholash yoki biror mavzuni chuqur o‘rganish kerakmi?"],
         'actions' => [
@@ -183,7 +183,7 @@ return [
             'intro' => 'FinanceLab real loyiha tajribasiga tayangan holda moliyaviy va investitsiya konsaltingi, amaliy ta’lim hamda dalillarga asoslangan tahlilni birlashtiradi.',
         ],
         'projects' => [
-            'label' => 'TANLANGAN LOYIHALAR', 'title' => 'Real loyihalar. Amaliy natijalar.',
+            'label' => 'TANLANGAN LOYIHALAR', 'title' => 'Amaliy tajribaga asoslangan professional salohiyat.',
             'intro' => 'Kapital sig‘imi yuqori tarmoqlardagi loyiha vazifalaridan misollar. Zarur hollarda mijoz nomi oshkor qilinmaydi.',
         ],
         'insights' => [

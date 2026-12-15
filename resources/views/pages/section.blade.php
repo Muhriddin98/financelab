@@ -102,27 +102,14 @@
         @endif
 
         @if($section === 'projects')
-            <section class="detail-section">
+            <section class="detail-section portfolio-note-section">
                 <div class="container">
-                    <div class="split-head"><h2>{{ __('ui.featured_title') }}</h2></div>
-                    <div class="project-grid">
-                        @foreach($projects as $p)
-                            <a href="{{ ($localePrefix ?? '').'/projects/'.$p['slug'].'/' }}" class="project-card">
-                                <div class="project-image">
-                                    @if(!empty($p['image_url']))
-                                        <img src="{{ $p['image_url'] }}" alt="" class="reference-image"
-                                             style="object-fit:cover">
-                                    @elseif(isset($projectImages[$p['slug']]))
-                                        @include('partials.reference-image', ['name' => $projectImages[$p['slug']]])
-                                    @endif
-                                </div>
-                                <div class="project-copy"><p class="card-category">{{ $p['industry'] }}</p>
-                                    <h3>{{ $p['title'] }}</h3>
-                                    <p>{{ $p['description'] }}</p><span
-                                        class="circle-arrow">@include('partials.lucide', ['name' => 'arrow-up-right', 'size' => 16])</span>
-                                </div>
-                            </a>
-                        @endforeach
+                    <div class="portfolio-note">
+                        <span class="portfolio-note-icon">@include('partials.lucide', ['name' => 'info', 'size' => 26])</span>
+                        <h2 class="portfolio-note-title">{{ __('ui.portfolio_note_title') }}</h2>
+                        <div class="portfolio-note-text">
+                            @foreach(__('ui.portfolio_note_body') as $text)<p>{{ $text }}</p>@endforeach
+                        </div>
                     </div>
                 </div>
             </section>
