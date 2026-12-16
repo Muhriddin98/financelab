@@ -1,12 +1,10 @@
 <section class="ab-sec ab-founder">
     <div class="container ab-founder-grid">
-        <div class="ab-founder-photo">
+        <div class="ab-adv-photo ab-founder-photo">
             @if($aboutFounder && $aboutFounder->photo_url)
             <img src="{{ $aboutFounder->photo_url }}?v={{ @filemtime(public_path(ltrim($aboutFounder->photo, '/'))) ?: 1 }}" alt="{{ $aboutFounder->name }}">
-            @elseif(is_file(public_path('images/founder.webp')))
-            <img src="/images/founder.webp?v={{ @filemtime(public_path('images/founder.webp')) ?: 1 }}" alt="{{ $aboutFounder->name ?? $founder['name'] }}">
             @else
-            @include('partials.reference-image', ['name' => 'founder', 'alt' => $aboutFounder->name ?? $founder['name']])
+            <span class="ab-adv-ph">@include('partials.lucide', ['name' => 'user', 'size' => 48])</span>
             @endif
         </div>
         <div class="ab-founder-bio">
