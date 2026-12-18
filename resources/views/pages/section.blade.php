@@ -190,10 +190,10 @@
                                         <tbody>
                                         @forelse($ind['projects'] as $p)
                                             <tr>
-                                                <td>{{ $p['title'] }}</td>
-                                                <td>{{ $p['initiator'] ?? '—' }}</td>
-                                                <td>{{ $p['capex'] ?? '—' }}</td>
-                                                <td>{{ $p['scope'] }}</td>
+                                                <td data-label="{{ __('ui.th_project') }}">{{ $p['title'] }}</td>
+                                                <td data-label="{{ __('ui.th_initiator') }}">{{ $p['initiator'] ?? '—' }}</td>
+                                                <td data-label="{{ __('ui.th_capex') }}">{{ $p['capex'] ?? '—' }}</td>
+                                                <td data-label="{{ __('ui.th_scope') }}">{{ $p['scope'] }}</td>
                                             </tr>
                                         @empty
                                             <tr>

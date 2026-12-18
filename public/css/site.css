@@ -92,3 +92,9 @@ body{font-family:Inter,Arial,Helvetica,sans-serif}
 .ab-emerging h2{max-width:none}.ab-emerging-text{max-width:none;margin:0 0 26px!important}
 .ab-founder-grid{grid-template-columns:108px 1fr 330px;gap:28px}.ab-founder-photo{width:108px;height:108px;border-radius:8px;background:#d3dbe5}@media(max-width:1100px){.ab-founder-grid{grid-template-columns:108px 1fr}}@media(max-width:640px){.ab-founder-grid{grid-template-columns:1fr}.ab-founder-photo{height:108px}}
 .ab-founder-photo .ab-adv-ph svg{width:48px;height:48px}
+
+/* Mobil tuzatishlar 2026-12-18: cascade tartib muammolari (keyingi qoidalar yutadi) */
+@media(max-width:900px){.portfolio-note{grid-template-columns:1fr;gap:14px}.portfolio-note-title{border-right:0;padding-right:0}}
+@media(max-width:640px){.ab-adv-grid{grid-template-columns:1fr}}
+@media(max-width:900px){.service-group-head h2{white-space:normal;overflow-wrap:anywhere}}
+@media(max-width:700px){.ind-acc summary{flex-wrap:wrap;row-gap:10px}.ind-acc summary strong{flex:1 1 120px;min-width:0;overflow-wrap:anywhere}.ind-acc-chevron{order:3;margin-left:auto}.ind-acc-count{order:4;margin-left:68px;white-space:nowrap}.portfolio-table{min-width:0}.portfolio-table thead{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.portfolio-table tbody tr{display:block;padding:12px 0;border-top:1px solid #e8eef5}.portfolio-table td{display:block;border-top:0;padding:5px 22px}.portfolio-table td:first-child{white-space:normal;font-size:16px}.portfolio-table td[data-label]::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#5b7290;margin-bottom:2px}.table-wrap{overflow-x:visible}.service-card{grid-template-columns:48px 1fr}.service-card-num{display:none}.service-card-icon{width:48px;height:48px}}

@@ -69,4 +69,5 @@
 - Launch yakuni: APP_DEBUG=false ✅, Telescope yopiq ✅, prune+cron ✅ (hosting segfault → minimal ext to'plam), admin parol (mijoz), redirectlar KERAK EMAS (sayt 3 kunlik, indeks yo'q).
 - Kontakt: mijoz emailiga test YUBORILDI ✅ (`sherovatov92@gmail.com`, ok:true).
 - RU+UZ kontent: admin orqali tarjimalar qo'shilmoqda (bir xil slug + Til prefiksi).
+- 2026-12-18 mobil tuzatishlar: `/projects/` portfolio-note (grid cascade — text tor ustunga siqilib ketardi) 1 ustun; portfolio jadvali telefonda yorliqli kartaga (data-label) aylandi; accordion badge 2-qatorga; `/about/` team grid ≤640px da 1 ustun (keyingi `repeat(2,1fr)` qoida 1fr ni yutardi); advisory h2/service-card ham shu turdagi overflow'dan tozalandi. 390/360px da overflow yo'q (CDP o'lchov + skrinshot).
 - 2026-12-15: FINAL doc (`FinanceLab_Website_Localization_FINAL_EN_RU_UZ.docx`, git da YO'Q — `.gitignore` da) → 4 lang fayl (~460 yozuv). EN tegilmadi. Eslatma: `f9dd60a` commit xabarida "project rows (DB)" deyilgan, lekin diff da faqat lang fayllar — DB o'zgarishi git da YO'Q (shu mashina DB: projects=3 EN, articles=4 EN).
